@@ -1,4 +1,4 @@
-import { ExpandableCardDemo } from "@/components/ui/expendables-card";
+import { ExpandableCardDemo } from "@/components/ui/expandables-card";
 import { getProduct } from "./services/product";
 
 export default async function ExitAnimation() {
